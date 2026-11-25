@@ -25,4 +25,4 @@ SPM under ultra-high vacuum yields the ultimate control over reaction conditions
 
 ---
 
-**Methods we use:** periodic DFT (VASP, FHI-AIMS), ab initio and machine-learning molecular dynamics, nudged elastic band, umbrella-sampling, and metadynamics for reaction paths, and good old statistical thermodynamics.
+**Methods we use:** periodic and molecular DFT, *ab initio* and machine-learning molecular dynamics, nudged elastic band, umbrella-sampling, and metadynamics for reaction paths, and good old statistical thermodynamics.
